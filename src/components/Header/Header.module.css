@@ -1,0 +1,144 @@
+/* Burger menu */
+.burgerNav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    z-index: 99;
+}
+
+.burgerNav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.burgerMenu:hover {
+    cursor: pointer;
+}
+
+.burgerNav li {
+    margin: 10px 0;
+}
+
+.burgerNav a {
+    font-family: "Inter";
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.burgerNav a:hover {
+    color: #2BD0D0;
+}
+
+.burgerToggle:checked ~ .burgerNav {
+    display: block;
+}
+
+/* Header main */
+.headerContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.burgerMenu {
+    display: none;
+}
+
+.headerSection {
+    display: flex;
+    align-items: center;
+}
+
+.headerLink {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.headerA {
+    text-decoration: none;
+    position: relative;
+    font-size: 15px;
+    font-weight: 900;
+    font-family: "Inter", "Arial";
+    color: #9E9AA8;
+}
+
+.headerLogin {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.loginA {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 900;
+    font-family: "Inter", "Arial";
+    color: #9E9AA8;
+}
+
+.signUp {
+    background-color: #2BD0D0;
+    color: #ffffff;
+    padding: 9px 24px;
+    border-radius: 30px;
+    border: 2px solid #2BD0D0;
+}
+
+.signUp:hover {
+    border-radius: 30px;
+    border: 2px solid #2BD0D0;
+    background-color: white;
+    color: #9E9AA8;
+    transition: 0.7s ease;
+    cursor: pointer;
+}
+
+.logIn:hover {
+    color: #2BD0D0;
+    transition: 0.7s ease;
+}
+
+.headerA a {
+    position: relative;
+    display: inline-block;
+}
+
+.headerA a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0px;
+    background-color: #9E9AA8;
+    transition: width 0.7s ease;
+}
+
+.headerA a:hover::after {
+    width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 690px) {
+    .headerLinks {
+        display: none;
+    }
+    .headerSignup {
+        display: none;
+    }
+    .burgerMenu {
+        display: block;
+    }
+}

@@ -1,0 +1,87 @@
+.footer {
+  background-color: hsl(260, 8%, 14%);
+  padding: 60px 0;
+  color: white;
+}
+
+.footerSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.shortlyWhiteLogo {
+  width: 120px;
+}
+
+.footerLinks {
+  display: flex;
+  gap: 60px;
+}
+
+.footerLinksList {
+  list-style: none;
+}
+
+.footerLinksList li {
+  margin-bottom: 10px;
+}
+
+.company {
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.footerA {
+  color: #bfbfbf;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.footerA:hover {
+  color: hsl(180, 66%, 49%);
+}
+
+.footerSocials {
+  display: flex;
+  align-items: center;
+}
+
+.socials {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.socials img {
+  width: 22px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.socials img:hover {
+  filter: brightness(0) saturate(100%) invert(67%) sepia(95%) saturate(316%) hue-rotate(131deg) brightness(96%) contrast(92%);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footerSection {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .footerLinks {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .footerSocials {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,111 @@
+.heroSection {
+  padding: 60px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== MAIN WRAPPER ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+}
+
+/* ===== HERO CONTENT (TEXT) ===== */
+.heroContent {
+  max-width: 500px;
+  z-index: 2;
+}
+
+.heroTitle {
+  font-size: 52px;
+  line-height: 1.2;
+  color: hsl(255, 11%, 22%);
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.heroText {
+  color: hsl(257, 7%, 63%);
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+/* ===== BUTTON ===== */
+.heroButton {
+  background-color: hsl(180, 66%, 49%);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.heroButton:hover {
+  background-color: hsl(180, 55%, 57%);
+}
+
+/* ===== HERO IMAGES (PC + BG) ===== */
+.heroImg {
+  width: 500px;
+  position: relative;
+  z-index: 2;
+}
+
+.heroBackImg {
+  position: absolute;
+  right: -120px;
+  top: 0;
+  width: 700px;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ======= RESPONSIVE ======= */
+
+/* Tablet (992px ↓) */
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .heroImg {
+    width: 75%;
+  }
+
+  .heroBackImg {
+    width: 120%;
+    right: -40px;
+    top: 0;
+  }
+
+  .heroTitle {
+    font-size: 40px;
+  }
+
+  .heroText {
+    font-size: 16px;
+  }
+}
+
+/* Mobile (576px ↓) */
+@media (max-width: 576px) {
+  .heroImg {
+    width: 95%;
+  }
+
+  .heroTitle {
+    font-size: 32px;
+  }
+
+  .heroButton {
+    width: 100%;
+    padding: 14px;
+  }
+}
